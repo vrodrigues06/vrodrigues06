@@ -15,7 +15,8 @@ I'm passionate about technology and creativity. Here you’ll find some projects
 
 ## 🟩 Latest Commit Energy
 
-![Rodrigues's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vrodrigues06&theme=radical)
+![Rodrigues's GitHub stats](https://github-readme-stats.vercel.app/api?username=vrodrigues06&show_icons=true&theme=radical)
+
 
 
 Keep building. One commit at a time. 🟩
