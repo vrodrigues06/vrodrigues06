@@ -1,6 +1,11 @@
-# Olá, eu sou Vitor 👋
+# 👋 Hey! It's me Vitor.
 
-Desenvolvedor de software focado em criar soluções web modernas e eficientes. Transformo ideias em aplicações reais e busco excelência em cada projeto.
+Software Engineer * Fullstack Web Developer
+
+
+
+
+
 
 ## 🛠 Tecnologias & Ferramentas
 
@@ -19,10 +24,16 @@ Desenvolvedor de software focado em criar soluções web modernas e eficientes. 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker"/>
 </p>
 
-## 📫 Contato
+## 🧠 About Me
+I'm passionate about technology and creativity. Here you’ll find some projects.
 - [Portfólio](SEU_LINK_DE_PORTFOLIO)
 - [Email](mailto:SEU_EMAIL)
 - [LinkedIn](SEU_LINK_DO_LINKEDIN)
 
-## 💡 Sobre mim
-"Acredito que código é uma forma de expressar soluções e criatividade. Cada linha que escrevo é um passo para construir algo significativo e impactante."
+## 💻 Tech Stack Highlights
+
+
+## 🟩 Latest Commit Energy
+
+
+Keep building. One commit at a time. 🟩
