@@ -1,14 +1,15 @@
 # Oi, eu sou o Vitor Rodrigues 👋
 
-**Desenvolvedor de Software Full Stack e Backend** · São Paulo, SP
-Desenvolvedor de Sistemas Jr. na AFS Group (logística e integrações corporativas) · Graduando em Engenharia de Software (UniCesumar, conclusão prevista em 2028)
+**Desenvolvedor Full Stack e Backend** em São Paulo, SP.
+
+Sou Desenvolvedor de Sistemas Jr. na AFS Group, uma empresa de logística, onde construo e mantenho sistemas que conversam com ERP, TMS e APIs fiscais e financeiras. Também curso Engenharia de Software na UniCesumar (conclusão prevista em 2028).
 
 ## O que eu faço
 
-Trabalho de ponta a ponta, da regra de negócio e do banco de dados até a API, o front-end, os testes, o Docker e a sustentação em produção. Meu foco é **integração entre sistemas**: ERP (SAP Business One), TMS, APIs fiscais e financeiras e troca de arquivos EDI, sempre com cuidado para não duplicar lançamentos e para conseguir investigar o que deu errado.
+Cuido do sistema de ponta a ponta: regra de negócio, banco de dados, API, front-end, testes, Docker e acompanhamento em produção. O que mais me interessa é fazer sistemas diferentes funcionarem juntos, sem duplicar lançamentos e com um jeito simples de investigar quando algo dá errado.
 
-- Integrações que rodam em produção, com fila, reprocessamento seguro, idempotência e logs por etapa
-- Plataformas full stack em Next.js, React, Fastify/Express, Prisma e PostgreSQL
+- Integrações em produção, com fila, reprocessamento seguro, idempotência e logs por etapa
+- Plataformas full stack com Next.js, React, Fastify/Express, Prisma e PostgreSQL
 - Testes automatizados (Vitest, Testing Library), Docker Compose e CI no GitHub Actions
 - Desenvolvimento com IA guiado por especificação: `AGENTS.md`, skills próprias e revisão por testes
 
